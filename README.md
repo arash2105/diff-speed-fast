@@ -1,7 +1,13 @@
 # Diff two texts faster
 
+[![make.fun](https://make.fun/badge/diff-speed-01-run-20261126.svg)](https://make.fun/bounty/diff-speed-01-run-20261126)
+[![rank](https://make.fun/badge/diff-speed-01-run-20261126/arash2105/diff-speed-fast/rank.svg)](https://make.fun/bounty/diff-speed-01-run-20261126)
+[![reward](https://make.fun/badge/diff-speed-01-run-20261126/arash2105/diff-speed-fast/reward.svg)](https://make.fun/bounty/diff-speed-01-run-20261126)
+
 A fast drop-in for makefun-diff 1.0.0: `solve.js` returns byte-identical
 patches, several times faster than the reference.
+
+An entry for the [make.fun bounty "Diff two texts faster"](https://make.fun/bounty/diff-speed-01-run-20261126).
 
 ## How it works
 
